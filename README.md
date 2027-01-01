@@ -80,6 +80,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Tanzhang](https://tanzhang-market-kit.hypebeast2k17.chatgpt.site/en) - Free calculator for one market event’s operating surplus from net receipts, sold-product costs, losses and expenses, no signup; CNY only, with no tax calculation or dedicated export.
 - [Drible Sign PDF](https://drible.co/pdf/sign) - Adds a drawn, typed or uploaded signature, dates and text to a PDF and downloads a signed copy of the same document, no signup, runs client-side in the browser.
 
+- [Markup Calculator](https://markupcalculator.store/) - Free markup and margin pricing calculator with reverse-cost and regional tax versions, no signup, calculations run client-side in the browser.
 ## Privacy
 
 - [SSL Server Test](https://www.ssllabs.com/ssltest/) - Deep analysis of a domain's SSL/TLS configuration by Qualys, no signup required.
