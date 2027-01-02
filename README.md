@@ -102,6 +102,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [PageFold](https://pagefold.tooleek.com/en/) - Merges, splits, reorders, rotates, compresses, page-numbers and watermarks PDFs with no signup; files are processed client-side in the browser and are not uploaded.
 - [EML to PDF](https://emltopdf.net/) - Opens .eml and .msg email files and saves each one as a PDF, no signup, files are read client-side and not uploaded, and images from the internet are not loaded unless you choose to (free tier: one PDF per email, no limit; a ZIP of all PDFs and one merged PDF are paid).
 - [PKPASS Viewer](https://pkpassviewer.com/) - Opens Apple Wallet .pkpass files in any browser, including on Android and Windows, and shows the pass and its barcode, no signup, the file is read client-side and not uploaded (free: viewing and PNG export; print-ready PDF export is paid).
+- [PDFelo](https://pdfelo.com/) - 41 free PDF, photo and signature tools with no signup, including compressing a PDF to an exact KB size and resizing photos and signatures for exam forms; 32 tools run entirely in the browser and 9 upload files to a server, and free use waits an hour after 4 tasks.
 
 ## Text & Writing
 
